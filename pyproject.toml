@@ -34,7 +34,7 @@ dependencies = []
 # reproducible. Never imported by the package.
 dev = [
     "ruff==0.17.4",
-    "mypy==2.4.1",
+    "mypy==2.5.0",
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
     # hypothesis dropped Python 3.10 after 6.168.5.
